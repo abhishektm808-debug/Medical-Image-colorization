@@ -1,0 +1,24 @@
+prompt for webhost
+
+python -m streamlit run colorize\colorize_app.py
+
+RUN pip install streamlit opencv-python numpy pillow
+
+python colorize/colorize_tk.py
+
+pip install -r requirements.txt
+
+# Change this:
+TILE_SIZE = 224
+OVERLAP = 112  # more overlap for smoother blend
+
+# Optional: apply small feather blending near patch edges
+# (Advanced, can be added later if needed)
+
+
+
+
+More overlap → smoother blending → fewer visible seams → sharper transitions.
+
+🔹 Current overlap: 32 pixels
+🔹 Better: 64 or even 112
